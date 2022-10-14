@@ -15,7 +15,7 @@ Clarifications the folders will not be generated automatically just by putting t
 
 ----
 
-### Button actions
+## Button actions
 > "Generar comando" button
 > > It only generates a command that you can run in the Windows console, but before executing the command you must go to the folder that contains the two folders both the folder that contains the files to be decompiled and the destination folder of the decompiled files.
 >
